@@ -1,0 +1,13 @@
+[project]
+name = "treemap-generator"
+version = "0.1.0"
+description = "Generates Treemaps of CSV data"
+authors = [{ name = "Robert McDermott", email = "robert.c.mcdermott@gmail.com" }, ]
+readme = "README.md"
+license = "Apache 2.0"
+requires-python = ">=3.13"
+dependencies = [
+    "kaleido>=1.2.0",
+    "pandas>=2.3.3",
+    "plotly>=6.4.0",
+]
